@@ -1,0 +1,9 @@
+import wollok.game.*
+import peleitas.*
+
+program PeleitasGame {
+	peleitas.setup()
+
+	game.start()
+}
+e
